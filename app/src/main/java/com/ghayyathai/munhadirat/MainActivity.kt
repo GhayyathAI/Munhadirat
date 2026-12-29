@@ -295,6 +295,7 @@ private fun MunhadiratBookApp(onKeepScreenOn: (Boolean) -> Unit) {
                 )
             }
         }
+    }
 
     if (showSettings) AlertDialog(
         onDismissRequest = { showSettings = false },
